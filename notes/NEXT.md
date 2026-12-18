@@ -48,7 +48,11 @@ observed ambiguity, overlap, or unnecessary friction.
 
 ## Immediate next task
 
-1. For the next substantive Website change, follow the start, validation,
+1. Track the [QMCPy v2.5 release](https://github.com/QMCSoftware/qmcpy/pull/663)
+   and its [citation workflow](https://github.com/QMCSoftware/qmcpy/pull/657).
+   Add a News & Events item once the release is published and its public links
+   are verified.
+2. For the next substantive Website change, follow the start, validation,
    synchronization, and publication steps in `AUTHOR_WORKFLOW.md`.
 
 ## Questions to resolve
