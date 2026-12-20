@@ -48,11 +48,24 @@ observed ambiguity, overlap, or unnecessary friction.
 
 ## Immediate next task
 
-1. Track the [QMCPy v2.5 release](https://github.com/QMCSoftware/qmcpy/pull/663)
+1. Add and verify the first three legacy redirects for
+   [QMCPy issue #569](https://github.com/QMCSoftware/qmcpy/issues/569) in the
+   `qmcpy.org` Cloudflare zone. The existing 301 sends both homepages and
+   all three deep links to `https://qmcsoftware.org/software/qmcpy.html`.
+   Keep the homepage redirect and give the exact paths priority over the
+   catch-all. The destination paths below are on `https://qmcsoftware.org`.
+   - `/publications/` → `/publications/`
+   - `/2020/06/25/why_add_q_to_mc/` → `/blogs/why-add-q-to-mc/`
+   - `/2021/06/04/digital-sequences-the-niederreiter-construction/` →
+     `/blogs/digital-sequences-the-niederreiter-construction/`
+
+   Verify both hosts, with and without trailing slashes on the deep links,
+   and confirm both homepages still reach the QMCPy project page.
+2. Track the [QMCPy v2.5 release](https://github.com/QMCSoftware/qmcpy/pull/663)
    and its [citation workflow](https://github.com/QMCSoftware/qmcpy/pull/657).
    Add a News & Events item once the release is published and its public links
    are verified.
-2. For the next substantive Website change, follow the start, validation,
+3. For the next substantive Website change, follow the start, validation,
    synchronization, and publication steps in `AUTHOR_WORKFLOW.md`.
 
 ## Questions to resolve

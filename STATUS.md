@@ -93,8 +93,9 @@ See [notes/NEXT.md](notes/NEXT.md) for the immediate operational handoff.
   organization.
 - The primary GitHub link targets the QMCSoftware organization; project pages
   link to their respective repositories and documentation.
-- The site uses `qmcsoftware.org` as its canonical URL and custom domain;
-  redirect behavior from the former domain still requires verification.
+- The site uses `qmcsoftware.org` as its canonical URL and custom domain.
+  Both old homepages redirect to the QMCPy project page. The first three
+  legacy deep links still need path-specific Cloudflare rules.
 - The historic 18-post QMCPy blog archive is published on the Website; the two
   May 2026 posts are migrated in a review branch, with publication still
   approval-gated.
