@@ -1,0 +1,34 @@
+---
+title: "QMCPy 2.5 released"
+date: 2026-12-22
+description: "New generating vector searches, sampling from finite mixtures and PyMC priors, and improvements to adaptive integration."
+categories:
+  - Software
+  - QMCPy
+toc: false
+---
+
+We are pleased to announce QMCPy 2.5, a substantial update to the open-source Python framework for quasi-Monte Carlo sampling and adaptive integration.
+
+Highlights include:
+
+- **Lattice rules and Kronecker sequences:** new component-by-component searches for generating vectors and tools for computing weighted discrepancies ([#556](https://github.com/QMCSoftware/qmcpy/pull/556), [#616](https://github.com/QMCSoftware/qmcpy/pull/616)). This release also corrects Kronecker discrepancy output shapes when `replications` is omitted ([#633](https://github.com/QMCSoftware/qmcpy/pull/633)).
+- **New true measures:** `Mixture` for finite mixture distributions and `PyMCWrapper` for sampling from supported PyMC priors ([#615](https://github.com/QMCSoftware/qmcpy/pull/615), [#640](https://github.com/QMCSoftware/qmcpy/pull/640)).
+- **Simplex sampling:** the new `SimplexUniform` class and a notebook on portfolio allocation ([#634](https://github.com/QMCSoftware/qmcpy/pull/634)).
+- **Importance sampling:** support for a geometric Brownian motion proposal in `FinancialOption` ([#644](https://github.com/QMCSoftware/qmcpy/pull/644)).
+- **Adaptive integration:** improved support for vector-valued integrands and corrected multilevel bias estimates ([#649](https://github.com/QMCSoftware/qmcpy/pull/649), [#651](https://github.com/QMCSoftware/qmcpy/pull/651)).
+- **Performance, documentation, testing, and citation improvements.**
+
+Install or upgrade (Python 3.9 or later):
+
+```bash
+python -m pip install --upgrade qmcpy
+```
+
+- [Release notes](https://github.com/QMCSoftware/qmcpy/releases/tag/v2.5)
+- [Documentation](https://qmcsoftware.org/qmcpy/)
+- [PyPI](https://pypi.org/project/qmcpy/)
+
+We welcome feedback, examples, and contributions.
+
+—The QMCPy Team
