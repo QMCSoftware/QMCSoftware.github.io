@@ -1,9 +1,7 @@
 [
   {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/fred-hickernell-siam-fellow/index.html"
-    ]
+    "listing": "/community/software-directory.html",
+    "items": []
   },
   {
     "listing": "/blogs/index.html",
@@ -33,8 +31,11 @@
     ]
   },
   {
-    "listing": "/community/software-directory.html",
-    "items": []
+    "listing": "/news/index.html",
+    "items": [
+      "/news/qmcpy-2-5/index.html",
+      "/news/fred-hickernell-siam-fellow/index.html"
+    ]
   },
   {
     "listing": "/publications/index.html",
