@@ -37,4 +37,5 @@ of package activity.
 - [QMCPy documentation](https://qmcsoftware.github.io/QMCSoftware/)
 - [Installation and quick-start resources](https://qmcsoftware.github.io/QMCSoftware/)
 - [Contributing guidelines](https://qmcsoftware.github.io/QMCSoftware/CONTRIBUTING/)
+- [Meet the QMCPy contributors](../community/people.qmd)
 - [Citation information](https://github.com/QMCSoftware/QMCSoftware/blob/main/cite_qmcpy.bib)

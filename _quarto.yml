@@ -12,6 +12,8 @@ project:
     - CNAME
     - assets/**
     - data/**
+    # Render the directory without publishing the source data.
+    - "!data/people.yml"
     - blogs/**/figures/**
     - "QMCSoftware/"
 
@@ -36,6 +38,8 @@ website:
         menu:
           - href: community/index.qmd
             text: Community overview
+          - href: community/people.qmd
+            text: QMCPy Contributors
           - href: community/software-directory.qmd
             text: QMC Software Directory
     right:

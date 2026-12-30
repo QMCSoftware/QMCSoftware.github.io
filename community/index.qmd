@@ -14,6 +14,8 @@ technical and contributor information:
 
 ## Community resources
 
+Meet the [QMCPy contributors](people.qmd).
+
 The [QMC Software Directory](software-directory.qmd) is a community-maintained
 guide to quasi-Monte Carlo software across organizations, programming
 languages, and application areas. Corrections and additions are welcome.

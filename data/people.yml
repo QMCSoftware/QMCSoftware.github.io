@@ -1,0 +1,398 @@
+# One record per person. Keep all of their GitHub usernames together.
+# Use group: contributors for everyone who has contributed, regardless of current activity.
+# Use group: maintainers for the core team. Only these two groups are rendered.
+# Leave name null when only a public username is known.
+# Leave photo null until approved. Store approved files in assets/people/
+# and give only the filename here. Prefer a homepage, then LinkedIn, then Google Scholar.
+
+# QMCPy contributors
+- name: Aadit Jain
+  group: contributors
+  github: [aaditj1962161]
+  current_affiliation: University of California San Diego
+  contribution: Aadit worked on plotting utilities and vectorized Monte Carlo integration.
+  linkedin: https://www.linkedin.com/in/aadit-jain-03bb80244/
+  scholar: https://scholar.google.com/citations?user=V3APhc4AAAAJ
+  contribution_url: https://qmcsoftware.org/blogs/cubmccltvec-vectorizing-the-cubmcclt-algorithm/
+  photo: null
+
+- name: Aditya Purav
+  group: contributors
+  github: [aditpur12]
+  contribution: Worked on compatibility with LatNet Builder.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/issues/309#issuecomment-5918667915
+  photo: null
+
+- name: Aleksei G. Sorokin
+  group: maintainers
+  github: [alegresor]
+  role: Steering Council member and Release Lead
+  position: Postdoctoral Scholar in Statistics
+  current_affiliation: University of Chicago
+  degree: PhD in Applied Mathematics
+  institution: Illinois Institute of Technology
+  graduation_year: 2025
+  contribution: >-
+    Aleksei co-developed QMCPy and adaptive methods for estimating several
+    integrals from a single sequence of sample points.
+  homepage: https://alegresor.github.io/
+  scholar: https://scholar.google.com/citations?user=q9O8NFkAAAAJ
+  paper: https://doi.org/10.21105/joss.09705
+  thesis: https://arxiv.org/abs/2511.21915
+  notebook: https://github.com/QMCSoftware/qmcpy/blob/master/demos/talk_paper_demos/SorokinThesis2025/sorokin_thesis_2025.ipynb
+  photo: null
+
+- name: Anders Pride
+  group: contributors
+  github: [AndersPride]
+  contribution: Developed search methods for lattice and Kronecker sequences.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/556
+  photo: null
+
+- name: Brandon Sharp
+  group: contributors
+  github: [algo-hawk]
+  current_affiliation: JPMorganChase
+  contribution: >-
+    Brandon develops unit tests for QMCPy and contributed regression tests for
+    Kronecker sequences.
+  linkedin: https://www.linkedin.com/in/brandon-sharp-b97793194/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/635
+  contribution_label: Kronecker tests
+  photo: null
+
+- name: Fred J. Hickernell
+  group: maintainers
+  github: [fjhickernell, fjhickernell-IllinoisTech, fredhickernell]
+  role: Steering Council member and Theory Lead
+  position: Professor of Applied Mathematics
+  current_affiliation: Illinois Institute of Technology
+  contribution: >-
+    Fred leads the theory work and reviews numerical algorithms, including
+    methods for vector integration.
+  homepage: https://fjhickernell.github.io/
+  scholar: https://scholar.google.com/citations?user=dJbMJG8AAAAJ
+  paper: https://doi.org/10.21105/joss.09705
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/649#pullrequestreview-6416808718
+  contribution_label: Vector integration review
+  photo: null
+
+- name: Jagadeeswaran Rathinavel
+  group: contributors
+  github: [jagadeesr]
+  role: Steering Council member
+  current_affiliation: Torc Robotics
+  contribution: >-
+    Jagadeeswaran contributed to Bayesian stopping criteria for integration in
+    QMCPy.
+  paper: https://doi.org/10.21105/joss.09705
+  linkedin: https://www.linkedin.com/in/jagadeesr/
+  contribution_url: https://qmcsoftware.org/blogs/bayesian-stopping-criteria/
+  contribution_label: Bayesian stopping criteria
+  photo: null
+
+- name: Jiangrui Kang
+  group: contributors
+  github: [JiangruiKang]
+  role: Documentation and Communication Co-Lead
+  position: PhD student in Applied Mathematics
+  current_affiliation: Illinois Institute of Technology
+  contribution: >-
+    Jiangrui maintains project documentation and the website, including the
+    blog archive and publications.
+  homepage: https://jiangruikang.github.io/
+  contribution_url: https://github.com/QMCSoftware/QMCSoftware.github.io/pull/5
+  contribution_label: Blog review
+  photo: null
+
+- name: Joshua Jay Herman
+  group: contributors
+  github: [zitterbewegung]
+  contribution: Updated demonstration notebooks and their dependencies.
+  linkedin: https://www.linkedin.com/in/joshuajherman/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/commit/d8fec0037fa2e4af8479ec15a4498e55f1453cf5
+  photo: null
+
+- name: Karm Dave
+  group: contributors
+  github: [Karm-Dave]
+  current_affiliation: Nirma University
+  contribution: >-
+    Karm is developing support for pricing American put options using the
+    Longstaff–Schwartz method.
+  linkedin: https://www.linkedin.com/in/karm-dave-0475a1275/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/625
+  contribution_label: American options
+  photo: null
+
+- name: Laasya Priya Vemuri
+  group: contributors
+  github: [Laasya-73, laasya-vemuri]
+  current_affiliation: Illinois Institute of Technology
+  contribution: >-
+    Laasya extended SciPyWrapper to support dependent and custom distributions
+    and added importance sampling for financial options.
+  linkedin: https://www.linkedin.com/in/priya-vemurii/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/644
+  contribution_label: Importance sampling
+  photo: null
+
+- name: Larysa Matiukha
+  group: contributors
+  github: [larissensium]
+  role: Documentation and Communication Co-Lead
+  current_affiliation: Illinois Institute of Technology
+  contribution: >-
+    Larysa reviews changes to the project and co-authored a guide to simulating
+    geometric Brownian motion.
+  linkedin: https://www.linkedin.com/in/larysamatiukha/
+  contribution_url: https://qmcsoftware.org/blogs/gbm-qmcpy/
+  contribution_label: Geometric Brownian motion
+  photo: null
+
+- name: Lior Blech
+  group: contributors
+  github: [nomadbl]
+  current_affiliation: Algocell
+  contribution: >-
+    Lior contributed the PyMCWrapper measure and works on vector integration in
+    QMCPy.
+  linkedin: https://www.linkedin.com/in/lior-blech-ab448047/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/640
+  contribution_label: PyMCWrapper
+  photo: null
+
+- name: Murray Fordyce
+  group: contributors
+  github: [unDeadHerbs]
+  contribution: >-
+    Murray is developing and testing methods for calculating bounds in
+    acceptance–rejection sampling.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/655
+  contribution_label: Sampling bounds
+  photo: null
+
+- name: Nathan Kirk
+  group: contributors
+  github: [nmkirk]
+  current_affiliation: University of St Andrews
+  contribution: Led the integration of message-passing Monte Carlo into QMCPy.
+  homepage: https://sites.google.com/view/nathankirk/home
+  scholar: https://scholar.google.com/citations?user=pAINurIAAAAJ
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/490
+  photo: null
+
+- name: Pieterjan Robbe
+  group: contributors
+  github: [PieterjanRobbe]
+  position: Computational scientist
+  current_affiliation: Sandia National Laboratories
+  contribution: >-
+    Pieterjan contributes to multilevel Monte Carlo methods and reviews how
+    QMCPy estimates bias across levels.
+  homepage: https://pieterjanrobbe.github.io/
+  scholar: https://scholar.google.com/citations?user=cjATzUoAAAAJ
+  paper: https://doi.org/10.21105/joss.09705
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/651#pullrequestreview-6252473771
+  contribution_label: Multilevel bias review
+  photo: null
+
+- name: Richard Varela
+  group: contributors
+  github: [rvare]
+  role: Release Co-Lead
+  contribution: Richard reviews release changes and helped prepare QMCPy 2.4.
+  homepage: https://rvare.github.io/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/603
+  contribution_label: QMCPy 2.4
+  photo: null
+
+- name: Sou-Cheng T. Choi
+  group: maintainers
+  github: [sou-cheng-choi, schoi32, schoikc]
+  role: Steering Council member, Documentation and Test Lead
+  position: Research Associate Professor
+  current_affiliation: Illinois Institute of Technology
+  contribution: >-
+    Sou-Cheng leads documentation and testing, reviews changes, and develops
+    automated quality checks.
+  homepage: https://www.iit.edu/directory/people/sou-cheng-choi
+  scholar: https://scholar.google.com/citations?user=P2I32kEAAAAJ
+  paper: https://doi.org/10.21105/joss.09705
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/637
+  contribution_label: Quality checks
+  photo: null
+
+- name: Yuhan Ding
+  group: contributors
+  github: [yding2]
+  current_affiliation: Illinois Institute of Technology
+  contribution: Added an example of pricing Asian options.
+  homepage: https://www.iit.edu/directory/people/yuhan-ding
+  scholar: https://scholar.google.com/citations?user=92BgQd8AAAAJ
+  contribution_url: https://github.com/QMCSoftware/qmcpy/commit/e86212e1c26bd80e92ee181cd54b914b3161cab6
+  photo: null
+
+- name: null
+  group: contributors
+  github: [E-G314]
+  contribution: >-
+    Corrected an indexing error in multilevel bias estimates and added tests
+    for the affected algorithms.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/651
+  contribution_label: Multilevel bias fix
+  photo: null
+
+- name: Abdul-Lateef Haji-Ali
+  group: contributors
+  github: [haji-ali]
+  current_affiliation: Heriot-Watt University
+  contribution: Contributed to the early QMCPy website and its introduction.
+  homepage: https://www.randomoid.com/
+  scholar: https://scholar.google.com/citations?user=bBgyABEAAAAJ
+  contribution_url: https://github.com/QMCSoftware/qmcpy/commit/371ce9d247a8e6186205917f795374832f72dd42
+  photo: null
+
+- name: Ally Pascual Kwan
+  group: contributors
+  github: [ally-kwan]
+  current_affiliation: Yale University
+  contribution: Contributed to the implementation of message-passing Monte Carlo.
+  linkedin: https://www.linkedin.com/in/allyk4/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/412
+  photo: null
+
+- name: Bocheng David Zhang
+  group: contributors
+  github: [bdavidzhang]
+  current_affiliation: University of Illinois Urbana-Champaign
+  contribution: >-
+    Implemented random lattice generator options and wrote a tutorial on
+    generating vectors.
+  homepage: https://bdavidzhang.github.io/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/310
+  photo: null
+
+- name: Dylan Xu
+  group: contributors
+  github: [thegman108]
+  current_affiliation: Amazon Web Services
+  contribution: Implemented a Matérn covariance kernel for Gaussian measures.
+  linkedin: https://www.linkedin.com/in/dylanx26/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/324
+  photo: null
+
+- name: Joseph Coco
+  group: contributors
+  github: [Baronlegend27]
+  current_affiliation: Luna Labs USA
+  contribution: Contributed plotting methods and tests for probability measures.
+  linkedin: https://www.linkedin.com/in/joseph-coco-4609b1239/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/308
+  photo: null
+
+- name: Jungtaek Kim
+  group: contributors
+  github: [jungtaekkim]
+  current_affiliation: University of Arkansas
+  contribution: Updated the use of random seeds in QMCPy.
+  homepage: https://jungtaekkim.github.io/
+  scholar: https://scholar.google.com/citations?user=KXNUYWgAAAAJ
+  contribution_url: https://github.com/QMCSoftware/qmcpy/commit/a8648796e2480ef6ee447df19e6144773f581f74
+  photo: null
+
+- name: Lijia Lin
+  group: contributors
+  github: [Sealybla]
+  current_affiliation: Johns Hopkins University
+  contribution: Contributed to the implementation of message-passing Monte Carlo.
+  linkedin: https://www.linkedin.com/in/lijia-lin/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/412
+  photo: null
+
+- name: Lynn Matar
+  group: contributors
+  github: [lmatar]
+  current_affiliation: Accenture
+  contribution: Contributed Python style improvements.
+  linkedin: https://www.linkedin.com/in/lynnmatar/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/commit/32318f8457982c50cec10797ba25644cc39eb89e
+  photo: null
+
+- name: Xin Tong
+  group: contributors
+  github: []
+  current_affiliation: University of Kansas Medical Center
+  homepage: https://homepages.math.uic.edu/~xtong20/
+  contribution: Contributed to the Guaranteed Automatic Integration Library (GAIL).
+  contribution_url: https://gailgithub.github.io/GAIL_Dev/
+  photo: null
+
+- name: B P Gayathri Ananya
+  group: contributors
+  github: [bananya007]
+  linkedin: https://www.linkedin.com/in/b-p-gayathri-ananya/
+  contribution: Contributed to the acceptance–rejection sampling implementation.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/commit/ac7b4f24527fb8fd62c68305fbcbf75d6646632f
+  photo: null
+
+- name: Joshua Park
+  group: contributors
+  github: [park1428]
+  contribution: >-
+    Implemented a Brownian bridge construction and wrote the accompanying
+    guide.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/523
+  photo: null
+
+- name: Samuel Vangu
+  group: contributors
+  github: [Samuel-Vangu]
+  current_affiliation: Université Grenoble Alpes
+  contribution: Implemented Latin hypercube, Korobov lattice and Hammersley samplers.
+  homepage: https://samuel-vangu.github.io/
+  linkedin: https://www.linkedin.com/in/samuel-vangu-8aa18a31a/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/582
+  photo: null
+
+- name: Sanjana Waghray
+  group: contributors
+  github: [sanjana-3002]
+  current_affiliation: Protocole
+  contribution: >-
+    Contributed to the development and integration of acceptance–rejection
+    sampling.
+  homepage: https://sanjanawaghray.com/
+  linkedin: https://www.linkedin.com/in/sanjana-waghray/
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/496
+  photo: null
+
+- name: Yifei Xiong
+  group: contributors
+  github: [Yifei-Xiong]
+  current_affiliation: Purdue University
+  contribution: Contributed an optimization for generating digital nets in base two.
+  homepage: https://yifei-xiong.github.io/
+  linkedin: https://www.linkedin.com/in/yifei-xiong/
+  scholar: https://scholar.google.com/citations?user=efqbO1YAAAAJ
+  contribution_url: https://github.com/QMCSoftware/qmcpy/commit/d0f48682e40dceba44d051de1a8021007094af94
+  photo: null
+
+- name: Annie Giokas
+  group: contributors
+  github: [angks7]
+  current_affiliation: Georgia Institute of Technology
+  linkedin: https://www.linkedin.com/in/angiokas/
+  contribution: Reviewed a documentation update.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/568#pullrequestreview-4749061738
+  photo: null
+
+- name: Ishaan H. N.
+  group: contributors
+  github: [ishn29]
+  current_affiliation: LeapCode
+  contribution: >-
+    Implemented distribution moments for Uniform, Gaussian and Kumaraswamy
+    measures.
+  contribution_url: https://github.com/QMCSoftware/qmcpy/pull/558
+  photo: null

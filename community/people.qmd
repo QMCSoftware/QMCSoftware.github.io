@@ -1,0 +1,41 @@
+---
+title: "QMCPy Contributors"
+description-meta: "Meet the people who maintain QMCPy and contribute to its development, testing, research and documentation."
+aliases:
+  - /community/alumni.html
+format:
+  html:
+    body-classes: people-page
+    html-math-method: mathml
+    grid:
+      body-width: 760px
+toc: false
+anchor-sections: false
+listing:
+  - id: maintainer-list
+    contents: ../data/people.yml
+    template: people.ejs.md
+    template-params:
+      group: maintainers
+    sort: "name asc"
+    sort-ui: false
+    filter-ui: false
+  - id: contributor-list
+    contents: ../data/people.yml
+    template: people.ejs.md
+    template-params:
+      group: contributors
+    sort: "name asc"
+    sort-ui: false
+    filter-ui: false
+---
+
+## Core Maintainers
+
+::: {#maintainer-list}
+:::
+
+## Contributors
+
+::: {#contributor-list}
+:::
