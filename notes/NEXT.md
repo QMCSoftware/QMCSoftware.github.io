@@ -7,12 +7,11 @@
 - Small, validated Website changes may be committed and pushed directly to
   `main`; longer, overlapping, or higher-risk work should use a short-lived
   branch.
-- The historic 18-post blog archive and the community QMC Software Directory
-  are live on the Website.
-- Pull request #4, adding the two May 2026 QMCPy posts, has been merged into
-  `main`.
-- The Brownian Bridge article and its two figures are in
-  `blogs/brownian-bridge/`, using the QMCPy 2.4 API and current demo links.
+- The Website has 22 blog posts, including the historic 18-post archive,
+  the two May 2026 posts, Brownian Bridge, and Mixed Distributions in QMCPy.
+- The [QMCPy 2.5 announcement](https://qmcsoftware.org/news/qmcpy-2-5/index.html)
+  is live. The [citation workflow](https://github.com/QMCSoftware/qmcpy/pull/657)
+  merged into QMCPy.
 - Community includes extensible directories for QMC software and university
   courses using QMCSoftware.
 - The QMCPy project page presents recent PyPI activity from a cached summary;
@@ -61,10 +60,11 @@ observed ambiguity, overlap, or unnecessary friction.
 
    Verify both hosts, with and without trailing slashes on the deep links,
    and confirm both homepages still reach the QMCPy project page.
-2. Track the [QMCPy v2.5 release](https://github.com/QMCSoftware/qmcpy/pull/663)
-   and its [citation workflow](https://github.com/QMCSoftware/qmcpy/pull/657).
-   Add a News & Events item once the release is published and its public links
-   are verified.
+2. Coordinate with [QMCPy PR #676](https://github.com/QMCSoftware/qmcpy/pull/676)
+   on the old documentation links in [issue #539](https://github.com/QMCSoftware/qmcpy/issues/539).
+   The old `/QMCSoftware/CONTRIBUTING/` and `/QMCSoftware/api/stopping_criteria/`
+   links still return 404. Verify the old homepage and both deep links reach
+   their corresponding pages under `/qmcpy/` before closing #539.
 3. For the next substantive Website change, follow the start, validation,
    synchronization, and publication steps in `AUTHOR_WORKFLOW.md`.
 

@@ -14,6 +14,7 @@
 - [x] Migrated “A QMCPy Quick Start,” preserving its original authorship, date,
   Keister example, equations, code, output, references, and figure.
 - [x] Added a sourced 2026 SIAM Fellow news item.
+- [x] Published the [QMCPy 2.5 release announcement](https://qmcsoftware.org/news/qmcpy-2-5/index.html).
 - [x] Added a hand-written featured publication and a one-record YAML catalog
   convention for ordinary publications.
 - [x] Restored the 24-paper WordPress Publications list with source provenance
@@ -50,6 +51,8 @@
   notebooks in the QMCPy repository.
 - [x] Added the two newer QMCPy documentation blogs, “Stop Re-running” and
   “How Much Accuracy Do You Need?”, bringing the current archive to 20 posts.
+- [x] Added Brownian Bridge and Mixed Distributions in QMCPy, bringing the
+  archive to 22 posts.
 - [x] Standardized blog chronology on one last-revised `date` per post, with no
   separate first-publication field, and retained the approved revised version
   of “Why Add Q to MC?”.
@@ -96,9 +99,8 @@ See [notes/NEXT.md](notes/NEXT.md) for the immediate operational handoff.
 - The site uses `qmcsoftware.org` as its canonical URL and custom domain.
   Both old homepages redirect to the QMCPy project page. The first three
   legacy deep links still need path-specific Cloudflare rules.
-- The historic 18-post QMCPy blog archive is published on the Website; the two
-  May 2026 posts are migrated in a review branch, with publication still
-  approval-gated.
+- The historic 18-post QMCPy blog archive and the two May 2026 posts are
+  published on the Website.
 - Blog cards and title blocks use each post's last-revised date; the archive is
   sorted newest revision first and does not carry a separate first-published
   date.
